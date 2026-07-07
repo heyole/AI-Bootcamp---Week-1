@@ -7,81 +7,120 @@
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="cards-container">
-        <div class="card">
-            <h1 class="card-title">Hobby</h1>
-            <p class="card-price">Free</p>
-            <div class="card-content">
-                <p class="includes-text">Includes:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        No credit card required
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Limited Agent requests
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Limited Tab completions
-                    </li>
+    <div class="page">
+        <header class="pricing-header">
+            <h1 class="page-title">Plans for every purpose.</h1>
+            <div class="billing-toggle">
+                <div class="billing-toggle__control" role="group" aria-label="Billing period">
+                    <button type="button" class="billing-option is-active" data-period="monthly" aria-pressed="true">Monthly</button>
+                    <button type="button" class="billing-option" data-period="annual" aria-pressed="false">Annual</button>
+                </div>
+                <span class="billing-save-pill">Save 20% with annual billing</span>
+            </div>
+        </header>
+
+        <div class="cards-container">
+        <div class="card" data-plan="hobby">
+            <div class="card-header">
+                <div class="card-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="6" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="8" cy="22" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="24" cy="22" r="3" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M16 9v6M16 15l-8 7M16 15l8 7" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2 class="card-title">Hobby</h2>
+                <div class="card-price">
+                    <span class="price-amount" data-monthly="0">$0</span>
+                    <span class="price-detail">USD / month<br>billed monthly</span>
+                </div>
+                <button class="card-cta card-cta--outline">Use Hobby for free</button>
+            </div>
+            <div class="card-features">
+                <ul class="features-list" data-visible-count="4">
+                    <li><span class="checkmark" aria-hidden="true">✓</span>No credit card required</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Limited Agent requests</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Limited Tab completions</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Community support</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Basic integrations</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>1 active project</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Standard response time</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Email notifications</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Public documentation access</li>
+                    <li class="feature-more"><button type="button" class="more-features-btn">+5 more features</button></li>
                 </ul>
             </div>
-            <button class="download-button">Download</button>
         </div>
-        <div class="card">
-            <h1 class="card-title">Pro</h1>
-            <p class="card-price">$20/mo.</p>
-            <div class="card-content">
+
+        <div class="card" data-plan="pro">
+            <div class="card-header">
+                <div class="card-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="5" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="8" cy="14" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="24" cy="14" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="6" cy="26" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="26" cy="26" r="2.5" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M16 7.5v4M14 12l-6 2M18 12l6 2M8 16.5v7.5M24 16.5v7.5" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2 class="card-title">Pro</h2>
+                <div class="card-price">
+                    <span class="price-amount" data-monthly="20">$20</span>
+                    <span class="price-detail">USD / month<br>billed monthly</span>
+                </div>
+                <button class="card-cta card-cta--solid">Get Pro plan</button>
+            </div>
+            <div class="card-features">
                 <p class="includes-text">Everything in Hobby, plus:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Extended limits on Agent
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Unlimited Tab completions
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Background Agents
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Maximum context windows
-                    </li>
+                <ul class="features-list" data-visible-count="4">
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Extended limits on Agent</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Unlimited Tab completions</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Background Agents</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Maximum context windows</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Priority support</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Advanced analytics</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Team collaboration</li>
+                    <li class="feature-extra"><span class="checkmark" aria-hidden="true">✓</span>Custom model selection</li>
+                    <li class="feature-more"><button type="button" class="more-features-btn">+4 more features</button></li>
                 </ul>
             </div>
-            <button class="download-button">Get Pro</button>
         </div>
-        <div class="card">
-            <h1 class="card-title">Enterprise</h1>
-            <p class="card-price">$40/mo.</p>
-            <div class="card-content">
+
+        <div class="card" data-plan="enterprise">
+            <div class="card-header">
+                <div class="card-icon" aria-hidden="true">
+                    <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+                        <circle cx="16" cy="4" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="8" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="24" cy="12" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="4" cy="22" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="16" cy="22" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <circle cx="28" cy="22" r="2" stroke="currentColor" stroke-width="1.5"/>
+                        <path d="M16 6v4M14 10l-6 2M18 10l6 2M8 14v6M24 14v6M6 22h8M18 22h8" stroke="currentColor" stroke-width="1.5"/>
+                    </svg>
+                </div>
+                <h2 class="card-title">Enterprise</h2>
+                <div class="card-price">
+                    <span class="price-amount" data-monthly="40">$40</span>
+                    <span class="price-detail">USD / month<br>billed monthly</span>
+                </div>
+                <button class="card-cta card-cta--solid">Get Enterprise plan</button>
+            </div>
+            <div class="card-features">
                 <p class="includes-text">Everything in Pro, plus:</p>
-                <ul class="features-list">
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Extended limits on Agent
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Unlimited Tab completions
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Background Agents
-                    </li>
-                    <li>
-                        <span class="checkmark">✓</span>
-                        Maximum context windows
-                    </li>
+                <ul class="features-list" data-visible-count="5">
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Dedicated account manager</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>SSO &amp; SAML integration</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Custom SLA agreements</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Audit logs &amp; compliance</li>
+                    <li><span class="checkmark" aria-hidden="true">✓</span>Unlimited team seats</li>
                 </ul>
             </div>
-            <button class="download-button">Get Enterprise</button>
+        </div>
         </div>
     </div>
+    <script src="script.js"></script>
 </body>
 </html>
